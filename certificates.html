@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificates | Ahmed Hossam</title>
+    <link rel="icon" type="image/svg+xml" href="python&ahmed.svg">
+    <link rel="stylesheet" href="python.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="py-blue">def</span> <span class="py-yellow">ahmed_hossam</span>():
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html"># home</a></li>
+                <li><a href="projects.html"># projects</a></li>
+                <li><a href="certificates.html" class="active"># certificates</a></li>
+                <li><a href="resources.html"># resources</a></li>
+            </ul>
+            <label class="theme-switch" title="Toggle Dark/Light Mode">
+                <input type="checkbox" id="theme-toggle" aria-label="Toggle Dark and Light Mode">
+                <span class="slider">
+                    <span class="switch-icon moon">🌙</span>
+                    <span class="switch-icon sun">☀️</span>
+                </span>
+            </label>
+        </div>
+    </nav>
+
+    <main>
+        <section id="certificates" class="section">
+            <h2 class="section-title"><span class="keyword">def</span> get_certificates():</h2>
+            <p class="section-subtitle"># Verified achievements along my Python journey.</p>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <div class="cert-img-wrapper" id="open-cert-modal">
+                        <img src="PythonCompiler.io-Python-Basics-Certificate.jpg" alt="Python Basics Certificate">
+                        <div class="overlay">Click to Zoom</div>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Python Basics Certification</h3>
+                        <p class="cert-meta">Issued by <strong>PythonCompiler.io</strong> • 18 December 2026</p>
+                        <p class="cert-details">Score: <span class="highlight">85%</span> | Credential ID: <code>2HER3A8DZB</code></p>
+                        <div class="tags">
+                            <span>Variables &amp; Types</span>
+                            <span>Operators</span>
+                            <span>Strings</span>
+                            <span>Conditions</span>
+                            <span>Loops</span>
+                            <span>Lists</span>
+                            <span>Tuples</span>
+                            <span>Dictionaries</span>
+                            <span>Sets</span>
+                            <span>Functions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2><span class="keyword">if</span> __name__ == <span class="string">"__main__"</span>: <span class="comment"># Contact Me</span></h2>
+            <div class="contact-links">
+                <a href="https://github.com/ahmed013python" target="_blank" rel="noopener noreferrer" class="contact-btn">
+                    <img src="github.png" alt="GitHub" class="mini-icon">
+                    github.com/ahmed013python
+                </a>
+                <a href="mailto:ahmedhossam4112013@gmail.com" class="contact-btn">
+                    <span class="mini-emoji">✉️</span>
+                    ahmedhossam4112013@gmail.com
+                </a>
+            </div>
+            <p class="copyright"> &copy; 2026 Ahmed Hossam</p>
+        </div>
+    </footer>
+
+    <div id="cert-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img" src="PythonCompiler.io-Python-Basics-Certificate.jpg" alt="Python Basics Certificate Full View">
+    </div>
+
+    <script src="python.js"></script>
+</body>
+</html>

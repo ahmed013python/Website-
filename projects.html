@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Ahmed Hossam</title>
+    <link rel="icon" type="image/svg+xml" href="python&ahmed.svg">
+    <link rel="stylesheet" href="python.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="py-blue">def</span> <span class="py-yellow">ahmed_hossam</span>():
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html"># home</a></li>
+                <li><a href="projects.html" class="active"># projects</a></li>
+                <li><a href="certificates.html"># certificates</a></li>
+                <li><a href="resources.html"># resources</a></li>
+            </ul>
+            <label class="theme-switch" title="Toggle Dark/Light Mode">
+                <input type="checkbox" id="theme-toggle" aria-label="Toggle Dark and Light Mode">
+                <span class="slider">
+                    <span class="switch-icon moon">🌙</span>
+                    <span class="switch-icon sun">☀️</span>
+                </span>
+            </label>
+        </div>
+    </nav>
+
+    <main>
+        <section class="section">
+            <h2 class="section-title"><span class="keyword">def</span> my_projects():</h2>
+            <p class="section-subtitle"># Python programs I built — view the source code or open them on GitHub.</p>
+
+            <div class="projects-list">
+
+                <!-- Project 1: PySecurity Simple System -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <div class="project-title-group">
+                            <img src="security.png" alt="PySecurity Icon" class="project-icon">
+                            <div>
+                                <h3>1. PySecurity Simple System</h3>
+                                <span class="file-tag">security.py</span>
+                            </div>
+                        </div>
+                        <a href="https://github.com/ahmed013python/PySecurity-Simple-System" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-small">
+                            View on GitHub
+                        </a>
+                    </div>
+
+                    <div class="code-card project-code">
+                        <div class="code-header">
+                            <span>security.py</span>
+                            <button class="copy-btn" data-target="code-security">Copy Code</button>
+                        </div>
+                        <pre><code id="code-security">print("welcome to PySecurity system")
+
+# sign up or login
+choice = input("signup or login ? : \n")
+create_password = None
+
+if choice == "signup":
+    name = input("what is your name : \n")
+    create_password = input("create password : \n")
+    confirm_password = input("confirm password : \n")
+
+    if create_password != confirm_password:
+        print("Passwords do not match")
+elif choice == "login":
+    password = input("password : \n")
+    if create_password is not None and password == create_password:
+        print("access granted ! \n ")
+    else:
+        print("alert - alert to https://python.org")
+
+print("--------------------------------------------------------------------")</code></pre>
+                    </div>
+                </article>
+
+                <!-- Project 2: PyCart simple app -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <div class="project-title-group">
+                            <img src="cart.png" alt="PyCart Icon" class="project-icon">
+                            <div>
+                                <h3>2. PyCart simple app</h3>
+                                <span class="file-tag">cart.py</span>
+                            </div>
+                        </div>
+                        <a href="https://github.com/ahmed013python/PyCart-simple-system" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-small">
+                            View on GitHub
+                        </a>
+                    </div>
+
+                    <div class="code-card project-code">
+                        <div class="code-header">
+                            <span>cart.py</span>
+                            <button class="copy-btn" data-target="code-cart">Copy Code</button>
+                        </div>
+                        <pre><code id="code-cart">menu = ["milk", "eggs", "bread", "cheese", "butter"]
+
+print("Welcome to the store! Here is our menu:")
+#display menu items
+for item in menu:
+    print(item)
+#prices for each item
+prices = {"milk": 2.5, "eggs": 3.0, "bread": 1.5, "cheese": 4.0, "butter": 2.0}
+choice = input("What would you like to buy? (type 'done' to finish): ")
+cart = []
+
+#add item to cart
+if choice in menu:
+    cart.append(choice)
+    print(f"{choice} has been added to your cart.")
+
+#display cart items 
+print("Your cart contains:")
+for item in cart:
+    print(item)
+
+#display total cost
+total_cost = sum(prices[item] for item in cart)
+print(f"Your total cost is: ${total_cost:.2f}")</code></pre>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2><span class="keyword">if</span> __name__ == <span class="string">"__main__"</span>: <span class="comment"># Contact Me</span></h2>
+            <div class="contact-links">
+                <a href="https://github.com/ahmed013python" target="_blank" rel="noopener noreferrer" class="contact-btn">
+                    <img src="github.png" alt="GitHub" class="mini-icon">
+                    github.com/ahmed013python
+                </a>
+                <a href="mailto:ahmedhossam4112013@gmail.com" class="contact-btn">
+                    <span class="mini-emoji">✉️</span>
+                    ahmedhossam4112013@gmail.com
+                </a>
+            </div>
+            <p class="copyright"> &copy; 2026 Ahmed Hossam</p>
+        </div>
+    </footer>
+
+    <script src="python.js"></script>
+</body>
+</html>
