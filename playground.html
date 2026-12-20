@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playground | Ahmed Hossam</title>
+    <link rel="icon" type="image/svg+xml" href="python&ahmed.svg">
+    <link rel="stylesheet" href="python.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="py-blue">def</span> <span class="py-yellow">ahmed_hossam</span>():
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html"># home</a></li>
+                <li><a href="projects.html"># projects</a></li>
+                <li><a href="playground.html" class="active"># playground</a></li>
+                <li><a href="certificates.html"># certificates</a></li>
+                <li><a href="resources.html"># resources</a></li>
+            </ul>
+            <label class="theme-switch" title="Toggle Dark/Light Mode">
+                <input type="checkbox" id="theme-toggle" aria-label="Toggle Dark and Light Mode">
+                <span class="slider">
+                    <span class="switch-icon moon">🌙</span>
+                    <span class="switch-icon sun">☀️</span>
+                </span>
+            </label>
+        </div>
+    </nav>
+
+    <main>
+        <section class="section">
+            <div class="playground-title-row">
+              <img src="code.png" alt="Python Playground Icon" class="playground-header-icon">
+              <h2 class="section-title"><span class="keyword">while</span> True: <span class="comment"># Python Playground</span></h2>
+            </div>
+            <p class="section-subtitle"># 100% pure JavaScript Python-basics runner — works instantly &amp; offline!</p>
+
+            <div class="playground-toolbar">
+                <div class="snippet-buttons">
+                    <button class="btn btn-secondary btn-small snippet-btn" data-snippet="basics">Basics &amp; Input</button>
+                    <button class="btn btn-secondary btn-small snippet-btn" data-snippet="logic">If / Elif / Logic</button>
+                    <button class="btn btn-secondary btn-small snippet-btn" data-snippet="func">Functions</button>
+                    <button class="btn btn-secondary btn-small snippet-btn" data-snippet="oop">OOP Class</button>
+                </div>
+                <span id="py-status" class="status-badge ready">Pure JS Engine Ready</span>
+            </div>
+
+            <div class="playground-container">
+                <div class="code-card playground-pane">
+                    <div class="code-header">
+                        <span>editor.py</span>
+                        <div class="editor-actions">
+                            <button id="clear-code-btn" class="copy-btn">Clear</button>
+                            <button id="run-code-btn" class="run-btn">▶ Run Code</button>
+                        </div>
+                    </div>
+                    <textarea id="python-editor" spellcheck="false" aria-label="Python Code Editor">name = "Ahmed"
+age = 13
+is_coder = True
+
+print("Hello", name)
+print("Next year age:", age + 1)
+
+if age >= 13 and is_coder:
+    print("You are a teen Python developer!")
+elif is_coder:
+    print("Keep coding!")
+else:
+    print("Start learning Python today!")</textarea>
+                </div>
+
+                <div class="code-card playground-pane">
+                    <div class="code-header">
+                        <span>output.txt</span>
+                        <button id="clear-output-btn" class="copy-btn">Clear Output</button>
+                    </div>
+                    <pre id="python-output" class="terminal-output">Click '▶ Run Code' to execute your Python script!</pre>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2><span class="keyword">if</span> __name__ == <span class="string">"__main__"</span>: <span class="comment"># Contact Me</span></h2>
+            <div class="contact-links">
+                <a href="https://github.com/ahmed013python" target="_blank" rel="noopener noreferrer" class="contact-btn">
+                    <img src="github.png" alt="GitHub" class="mini-icon">
+                    github.com/ahmed013python
+                </a>
+                <a href="mailto:ahmedhossam4112013@gmail.com" class="contact-btn">
+                    <span class="mini-emoji">✉️</span>
+                    ahmedhossam4112013@gmail.com
+                </a>
+            </div>
+            <p class="copyright"> &copy; 2026 Ahmed Hossam</p>
+        </div>
+    </footer>
+
+    <script src="python.js"></script>
+</body>
+</html>
