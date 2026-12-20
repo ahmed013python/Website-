@@ -510,6 +510,13 @@ main {
     margin-bottom: 1.2rem;
 }
 
+.cert-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
 .highlight {
     color: #16a34a;
     font-weight: 700;
@@ -658,6 +665,133 @@ main {
     font-size: 40px;
     font-weight: bold;
     cursor: pointer;
+}
+
+/* Python Playground Page */
+.playground-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.snippet-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.snippet-btn {
+    border: none;
+    cursor: pointer;
+    font-family: 'Fira Code', monospace;
+}
+
+.status-badge {
+    font-family: 'Fira Code', monospace;
+    font-size: 0.85rem;
+    padding: 0.35rem 0.8rem;
+    border-radius: 20px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--py-yellow);
+    color: var(--py-yellow);
+}
+
+.status-badge.ready {
+    border-color: #22c55e;
+    color: #22c55e;
+}
+
+.playground-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+.playground-pane {
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.editor-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.run-btn {
+    background-color: #22c55e;
+    color: #0f172a;
+    border: none;
+    border-radius: 6px;
+    padding: 0.3rem 0.85rem;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.run-btn:hover:not(:disabled) {
+    opacity: 0.88;
+}
+
+.run-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#python-editor {
+    width: 100%;
+    min-height: 320px;
+    padding: 1.25rem;
+    background-color: var(--bg-code);
+    color: var(--text-main);
+    border: none;
+    outline: none;
+    resize: vertical;
+    font-family: 'Fira Code', monospace;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.terminal-output {
+    min-height: 320px;
+    padding: 1.25rem;
+    margin: 0;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    color: #22c55e;
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+body.light-mode .terminal-output {
+    color: #15803d;
+}
+
+.playground-title-row {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    margin-bottom: 0.75rem;
+}
+
+.playground-title-row .section-title {
+    margin-bottom: 0;
+}
+
+.playground-header-icon {
+    width: 46px;
+    height: 46px;
+    object-fit: contain;
+    border-radius: 10px;
+    background-color: var(--bg-card);
+    padding: 4px;
+    border: 1px solid var(--border-color);
+    flex-shrink: 0;
 }
 
 @media (max-width: 768px) {
