@@ -9,7 +9,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-    <meta name="msvalidate.01" content="DB5BBE4994F6E9BDF243AD49DAAE4577" />
 </head>
 <body>
 
@@ -21,6 +20,7 @@
             <ul class="nav-links">
                 <li><a href="index.html"># home</a></li>
                 <li><a href="projects.html"># projects</a></li>
+                <li><a href="playground.html"># playground</a></li>
                 <li><a href="certificates.html" class="active"># certificates</a></li>
                 <li><a href="resources.html"># resources</a></li>
             </ul>
@@ -39,8 +39,35 @@
             <h2 class="section-title"><span class="keyword">def</span> get_certificates():</h2>
             <p class="section-subtitle"># Verified achievements along my Python journey.</p>
             <div class="cert-grid">
+
+                <!-- Certificate 2: Python Programming Certification (90%) -->
                 <div class="cert-card">
-                    <div class="cert-img-wrapper" id="open-cert-modal">
+                    <div class="cert-img-wrapper">
+                        <img src="PythonCompiler.io-Python-Programming-Certificate.jpg" alt="Python Programming Certificate">
+                        <div class="overlay">Click to Zoom</div>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Python Programming Certification</h3>
+                        <p class="cert-meta">Issued by <strong>PythonCompiler.io</strong> • 20 December 2026</p>
+                        <p class="cert-details">Score: <span class="highlight">90%</span> | Credential ID: <code>6WJUESVHEZ</code></p>
+                        <div class="tags">
+                            <span>Functions</span>
+                            <span>Exceptions</span>
+                            <span>Classes and objects</span>
+                            <span>Modules</span>
+                            <span>Iterators and generators</span>
+                            <span>Decorators</span>
+                            <span>Comprehensions</span>
+                            <span>Strings and formatting</span>
+                            <span>Collections</span>
+                            <span>Files</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate 1: Python Basics Certification (85%) -->
+                <div class="cert-card">
+                    <div class="cert-img-wrapper">
                         <img src="PythonCompiler.io-Python-Basics-Certificate.jpg" alt="Python Basics Certificate">
                         <div class="overlay">Click to Zoom</div>
                     </div>
@@ -62,6 +89,7 @@
                         </div>
                     </div>
                 </div>
+
             </div>
         </section>
     </main>
@@ -85,7 +113,7 @@
 
     <div id="cert-modal" class="modal">
         <span class="close-modal">&times;</span>
-        <img class="modal-content" id="modal-img" src="PythonCompiler.io-Python-Basics-Certificate.jpg" alt="Python Basics Certificate Full View">
+        <img class="modal-content" id="modal-img" src="PythonCompiler.io-Python-Programming-Certificate.jpg" alt="Certificate Full View">
     </div>
 
     <script src="python.js"></script>
