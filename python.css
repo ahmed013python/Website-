@@ -515,7 +515,7 @@ main {
     flex-direction: column;
     gap: 2rem;
     margin-top: 1.5rem;
-}
+} 
 
 .highlight {
     color: #16a34a;
