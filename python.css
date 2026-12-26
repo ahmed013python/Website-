@@ -510,19 +510,8 @@ main {
     margin-bottom: 1.2rem;
 }
 
-.cert-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-    margin-top: 1.5rem;
-} 
-
 .cert-grid .cert-card {
-    margin-bottom: 2rem;
-}
-
-.cert-grid .cert-card:last-child {
-    margin-bottom: 0;
+    margin-bottom: 2rem !important;
 }
 
 .highlight {
