@@ -791,6 +791,12 @@ body.light-mode .terminal-output {
     flex-shrink: 0;
 }
 
+.project-links {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+}
+
 @media (max-width: 768px) {
     .hero-text h1 { font-size: 1.6rem; }
     .nav-container { justify-content: center; }
